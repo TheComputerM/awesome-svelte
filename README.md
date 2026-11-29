@@ -64,6 +64,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
       - [JetBrains](#jetbrains)
   - [Application Examples](#application-examples)
     - [Desktop](#desktop)
+    - [Web](#web)
 
 ## Resources
 
@@ -433,3 +434,7 @@ _Text editor plugins._
 - [Zephyr](https://github.com/Prismo-Studio/Zephyr) - Open-source mod manager for PC games with built-in Archipelago multiworld randomizer support, built with Svelte 5 and Tauri 2.
 - [PR Cockpit](https://github.com/theolundqvist/pr-cockpit) - An extremely fast GitHub for reviewing pull requests: PRs open in about 20 ms. Keyboard-first, with a CLI for coding agents. Svelte 5 runes UI over a Bun server.
 - [NiceDB](https://github.com/maxib0n/NiceDB) - Desktop database client for PostgreSQL, MySQL, MongoDB, Redis and twenty other engines, with a Svelte 5 interface in a Tauri 2 shell.
+
+### Web
+
+- [TrueDraft CAD](https://github.com/truedraftcad/truedraft-cad) - Open-source browser-native multi-story 2D/3D floor plan CAD studio with AutoCAD DXF import/export, true-to-scale vector PDF blueprints, and real-time Three.js walkthroughs, built with Svelte 5 and TypeScript.
