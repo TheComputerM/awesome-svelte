@@ -383,6 +383,7 @@ _For Single Page Applications (SPAs) and more._
 ## Dev Tools
 
 - [Frontman](https://github.com/frontman-ai/frontman) - Open-source AI coding agent that lives in your browser with click-to-edit and hot reload for Svelte apps.
+- [LogBrew](https://github.com/LogBrewCo/sdk/tree/main/js/logbrew-svelte) - Error tracking for Svelte 5 and SvelteKit, with server hooks that link each error to its request, logs, and trace.
 
 ### Adapters
 
