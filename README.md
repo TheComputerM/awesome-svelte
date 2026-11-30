@@ -245,6 +245,7 @@ _Display non-editable events in a calendar._
 ### Graphs
 
 - [svelte-flow](https://svelteflow.dev) - A customizable Svelte component for building node-based editors and interactive diagrams by the creators of React Flow
+- [archscript-diagram](https://github.com/schlummer13/archscript-diagram) - A Svelte action that draws interactive software architecture diagrams from code.
 
 ### Miscellaneous
 
