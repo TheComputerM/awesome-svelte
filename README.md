@@ -402,6 +402,7 @@ _Lint and format your code._
 - [@testing-library/svelte](https://github.com/testing-library/svelte-testing-library) - Simple and complete Svelte DOM testing utilities that encourage good testing practices.
 - [jest-transform-svelte](https://github.com/rspieker/jest-transform-svelte) - Jest Transformer for Svelte components.
 - [Mockatoo](https://mockatoo.globalunderdog.com) - Hosted mock OAuth provider for testing GitHub, Google and six other sign-ins in SvelteKit apps without real accounts, with a [SvelteKit guide](https://mockatoo.globalunderdog.com/docs/sveltekit) for Better Auth and Auth.js.
+- [TestMu AI SmartUI](https://www.testmuai.com/support/docs/smart-ui-storybook/) - Visual regression testing for Storybook stories, run from a Storybook server or static build, so it works with Svelte Storybook projects.
 
 ### Editors
 
