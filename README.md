@@ -320,6 +320,7 @@ _Individual form components._
 - [svelte-query](https://sveltequery.vercel.app/) - Fetch, cache and update data in your Svelte applications all without touching any "global state".
 - [tanstack-svelte-query](https://tanstack.com/query/latest/docs/svelte/overview) - Framework agnostic type-safe query and mutation library for Svelte.
 - [@stitchapi/svelte](https://github.com/rejifald/StitchAPI/tree/main/packages/svelte) - Streaming-first StitchAPI bindings: typed, validated `stitchStore` / `stitchStreamStore` Svelte stores that re-render as response deltas arrive.
+- [@hibira-io/svelte](https://github.com/hibira-io/svelte) - Realtime stores for pusher-js and Pusher-compatible servers: shared channels, events, presence and LLM token streaming for SvelteKit.
 
 ### Sound & Video
 
