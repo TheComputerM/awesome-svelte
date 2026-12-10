@@ -383,6 +383,7 @@ _For Single Page Applications (SPAs) and more._
 ## Dev Tools
 
 - [Frontman](https://github.com/frontman-ai/frontman) - Open-source AI coding agent that lives in your browser with click-to-edit and hot reload for Svelte apps.
+- [Glide](https://github.com/SrivarsanK/Glide) - Code-native visual editor for live Svelte apps that edits elements visually and writes minimal AST diffs back to `.svelte` source files.
 
 ### Adapters
 
