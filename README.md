@@ -394,7 +394,7 @@ _Lint and format your code._
 
 - [prettier-plugin-svelte](https://github.com/sveltejs/prettier-plugin-svelte) - Format your components using prettier.
 - [svelte-check](https://www.npmjs.com/package/svelte-check) - Check your code.
-- [svelte-check-native](https://github.com/harshmandan/svelte-check-native) - Drop-in `svelte-check` replacement written in Rust and powered by TypeScript 7's native compiler, around 10x faster.
+- [svelte-check-native](https://github.com/harshmandan/svelte-check-native) - Drop-in `svelte-check` replacement written in Rust and powered by TypeScript 7's native compiler, around 10x faster. [Website](https://svelte-check-native.harsh.ink).
 - [eslint-plugin-svelte](https://github.com/sveltejs/eslint-plugin-svelte) - An ESLint plugin for Svelte using AST.
 
 ### Test
