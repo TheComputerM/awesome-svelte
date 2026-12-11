@@ -313,6 +313,7 @@ _Individual form components._
 
 - [svelte-checkbox](https://github.com/HosseinShabani/svelte-checkbox) - A checkbox component (cool animation, customizable). _(pre-v5)_
 - [svelte-toggle](https://github.com/beyonk-adventures/svelte-toggle) - Basic toggle component with styling. _(pre-v5)_
+- [trustcaptcha-svelte](https://github.com/FrediLehmann/trustcaptcha-svelte) - Integrates the TrustCaptcha widget into Svelte 5 and SvelteKit forms for background CAPTCHA verification.
 
 ### HTTP Requests
 
