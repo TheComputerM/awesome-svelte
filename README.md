@@ -64,6 +64,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
       - [JetBrains](#jetbrains)
   - [Application Examples](#application-examples)
     - [Desktop](#desktop)
+    - [Web](#web)
 
 ## Resources
 
@@ -433,3 +434,9 @@ _Text editor plugins._
 - [Zephyr](https://github.com/Prismo-Studio/Zephyr) - Open-source mod manager for PC games with built-in Archipelago multiworld randomizer support, built with Svelte 5 and Tauri 2.
 - [PR Cockpit](https://github.com/theolundqvist/pr-cockpit) - An extremely fast GitHub for reviewing pull requests: PRs open in about 20 ms. Keyboard-first, with a CLI for coding agents. Svelte 5 runes UI over a Bun server.
 - [NiceDB](https://github.com/maxib0n/NiceDB) - Desktop database client for PostgreSQL, MySQL, MongoDB, Redis and twenty other engines, with a Svelte 5 interface in a Tauri 2 shell.
+
+### Web
+
+- [PixelDoll](https://github.com/Shilo/PixelDoll) - Paper-doll editor for 2D pixel-art game characters: swappable, frame-aligned gear layers generated with PixelLab AI and exported to Godot, Unity, Phaser and more. Built with Svelte 5.
+- [Pixilate](https://github.com/Shilo/pixilate) - Turns AI-generated or handmade images into true pixel art at the exact size you choose, deterministically and entirely in the browser. Built with Svelte 5.
+- [Colorfetti](https://github.com/Shilo/colorfetti) - Recolors images, sprites and animated GIFs with a palette generated from your artwork, a preset or your own, on your device. Built with Svelte 5.
