@@ -439,3 +439,4 @@ _Text editor plugins._
 
 - [PixelDoll](https://github.com/Shilo/PixelDoll) - Paper-doll editor for 2D pixel-art game characters: swappable, frame-aligned gear layers generated with PixelLab AI and exported to Godot, Unity, Phaser and more. Built with Svelte 5.
 - [Pixilate](https://github.com/Shilo/pixilate) - Turns AI-generated or handmade images into true pixel art at the exact size you choose, deterministically and entirely in the browser. Built with Svelte 5.
+- [Colorfetti](https://github.com/Shilo/colorfetti) - Recolors images, sprites and animated GIFs with a palette generated from your artwork, a preset or your own, on your device. Built with Svelte 5.
