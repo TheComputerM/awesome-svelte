@@ -383,6 +383,7 @@ _For Single Page Applications (SPAs) and more._
 ## Dev Tools
 
 - [Frontman](https://github.com/frontman-ai/frontman) - Open-source AI coding agent that lives in your browser with click-to-edit and hot reload for Svelte apps.
+- [Feega](https://github.com/andreabuttarelli/feega) - Free, open-source visual editor: click an element in your running SvelteKit or Svelte app, edit it like in Figma, and the change is written to your source.
 
 ### Adapters
 
