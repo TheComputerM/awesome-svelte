@@ -354,6 +354,7 @@ _Individual form components._
 - [ParaglideJS](https://inlang.com/m/dxnzrydw/library-inlang-paraglideJsAdapterSvelteKit) - Tiny, typesafe i18n library with translated links out of the box.
 - [wuchale](https://github.com/K1DV5/wuchale) - Internationalization library that lets you just write your code, no function calls or other ceremonies needed.
 - [svelte-intlayer](https://github.com/aymericzip/intlayer) - Per-component i18n focused on bundle size. Declarative + compiler based i18n.
+- [Whisper i18n](https://github.com/Shilo/whisper-i18n) - Tiny runtime i18n for Svelte 5 with lazy-loaded locales, plurals, Intl formatting and a dev overlay for missing keys, in about 2.2 kB.
 
 ## Routers
 
