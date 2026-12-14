@@ -395,6 +395,7 @@ _Lint and format your code._
 - [prettier-plugin-svelte](https://github.com/sveltejs/prettier-plugin-svelte) - Format your components using prettier.
 - [svelte-check](https://www.npmjs.com/package/svelte-check) - Check your code.
 - [eslint-plugin-svelte](https://github.com/sveltejs/eslint-plugin-svelte) - An ESLint plugin for Svelte using AST.
+- [design-guard](https://github.com/madhav669/design-guard) - AST-based Design System linter, Svelte 3/4 to Svelte 5 Runes (`$props()`, `$derived()`) codemod CLI, and MCP server.
 
 ### Test
 
