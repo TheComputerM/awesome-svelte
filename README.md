@@ -264,6 +264,7 @@ _Display non-editable events in a calendar._
 - [svelte-streamdown](https://github.com/beynar/svelte-streamdown) - Port of [streamdown](https://streamdown.ai/). An all in one markdown renderer optimized for streaming with built in styles, math, mermaid, code highlighting support and more.
 - [svelte-bash](https://github.com/YusufCeng1z/svelte-bash) - A customizable terminal-style component for Svelte 5.
 - [crd-ui](https://github.com/JuandaGarcia/crd-ui) - Credit and debit card visualization for payment forms and saved-card views, with live brand detection and a 3D flip.
+- [qrdx](https://qrdx.dev/docs/svelte) - A `use:qrcode` action for Svelte 4 and 5 that draws styled QR codes as SVG, follows your state, and renders on the server in SvelteKit.
 
 ## Scaffold
 
