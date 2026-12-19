@@ -306,6 +306,7 @@ _Templates / boilerplate / starter kits / stack ensemble / Yeoman generator._
 - [svelte-form-builder](https://github.com/pragmatic-engineering/svelte-form-builder-community) - A No-code Drag n Drop Form Builder built for Svelte.
 - [Svelte Form Builder](https://svelte-form-builder.vercel.app) - Create forms with Shadcn Svelte, Superforms and ZOD | Valibot Schema within minutes.
 - [Formisch](https://formisch.dev/svelte/guides/introduction/) - A form library for Svelte with focus on performance, type safety and bundle size.
+- [brewpage-data](https://github.com/kochetkov-ma/brewpage-openapi/tree/main/packages/data) - Readable stores that save form answers, votes and guestbook entries on Svelte pages published on [BrewPage](https://brewpage.app), and run against a local preview on localhost.
 
 #### Form Components
 
