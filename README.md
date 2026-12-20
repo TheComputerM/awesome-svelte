@@ -433,3 +433,7 @@ _Text editor plugins._
 - [Zephyr](https://github.com/Prismo-Studio/Zephyr) - Open-source mod manager for PC games with built-in Archipelago multiworld randomizer support, built with Svelte 5 and Tauri 2.
 - [PR Cockpit](https://github.com/theolundqvist/pr-cockpit) - An extremely fast GitHub for reviewing pull requests: PRs open in about 20 ms. Keyboard-first, with a CLI for coding agents. Svelte 5 runes UI over a Bun server.
 - [NiceDB](https://github.com/maxib0n/NiceDB) - Desktop database client for PostgreSQL, MySQL, MongoDB, Redis and twenty other engines, with a Svelte 5 interface in a Tauri 2 shell.
+
+### Web
+
+- [TrueDraft CAD](https://github.com/truedraftcad/truedraft-cad) - Open-source browser CAD studio built with Svelte 5, SvelteKit, SVG 2D drafting, and Three.js 3D architectural extrusion with DXF, STL, OBJ, GLB, and ANSI/ARCH blueprint PDF export.
