@@ -313,6 +313,7 @@ _Individual form components._
 
 - [svelte-checkbox](https://github.com/HosseinShabani/svelte-checkbox) - A checkbox component (cool animation, customizable). _(pre-v5)_
 - [svelte-toggle](https://github.com/beyonk-adventures/svelte-toggle) - Basic toggle component with styling. _(pre-v5)_
+- [upup](https://github.com/DevinoSolutions/upup/tree/main/packages/svelte) - A file uploader for Svelte 5 with drag and drop, camera and cloud drives that sends files straight to your own S3-compatible storage.
 
 ### HTTP Requests
 
