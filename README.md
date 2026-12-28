@@ -281,6 +281,7 @@ _Templates / boilerplate / starter kits / stack ensemble / Yeoman generator._
 - [My SvelteKit Starter](https://github.com/moisesvalero/my-sveltekit-starter) - A production-ready SvelteKit boilerplate optimized for AI-assisted development, featuring Svelte 5 runes, Tailwind CSS v4, shadcn-svelte style components, i18n, and pre-configured agent instructions.
 - [microfolio](https://github.com/aker-dev/microfolio) - A static portfolio generator for creatives built with SvelteKit and Tailwind CSS 4, where content is just folders and Markdown files instead of a database, with interactive maps, EXIF metadata extraction and no tracking.
 - [Svelte Commerce](https://github.com/itswadesh/svelte-commerce) - A headless SvelteKit storefront that connects to Shopify, WooCommerce, Medusa, Saleor, Vendure and 21 other ecommerce backends through swappable connector packages.
+- [Contractor Starter SvelteKit](https://github.com/instabids/contractor-starter-sveltekit) - MIT SvelteKit 2 + Svelte 5 static starter with zero-cookie sizing calculators and 47 offline bilingual Open Home Quote Standard (OHQS v1) scope forms.
 
 ## Utilities
 
