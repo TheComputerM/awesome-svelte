@@ -426,6 +426,9 @@ _Text editor plugins._
 - [Svelte](https://plugins.jetbrains.com/plugin/12375-svelte) - Syntax highlighting and support for JetBrains.
 
 ## Application Examples
+### Web
+
+- [Spotify Top Explorer](https://github.com/tawan-chaidee/spotify-analyzer) - Ad-free, zero-backend Spotify stats dashboard and playlist CSV/JSON exporter built with Svelte 5 and Cloudflare Workers.
 
 ### Desktop
 
