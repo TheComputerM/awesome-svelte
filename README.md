@@ -264,6 +264,7 @@ _Display non-editable events in a calendar._
 - [svelte-streamdown](https://github.com/beynar/svelte-streamdown) - Port of [streamdown](https://streamdown.ai/). An all in one markdown renderer optimized for streaming with built in styles, math, mermaid, code highlighting support and more.
 - [svelte-bash](https://github.com/YusufCeng1z/svelte-bash) - A customizable terminal-style component for Svelte 5.
 - [crd-ui](https://github.com/JuandaGarcia/crd-ui) - Credit and debit card visualization for payment forms and saved-card views, with live brand detection and a 3D flip.
+- [oxpage](https://github.com/oxpage/oxpage) - Pure-Rust, zero-AGPL WebAssembly Office viewer (`oxpage/svelte`) rendering DOCX, PPTX, XLSX, CSV, and WPS directly in the browser to SVG, PNG, and vector PDF 1.7 with no server required.
 
 ## Scaffold
 
