@@ -387,6 +387,7 @@ _For Single Page Applications (SPAs) and more._
 ### Adapters
 
 - [JesterKit EXE](https://github.com/Hugo-Dz/exe) - An adapter to distribute your SvelteKit web app as a single executable binary with zero runtime dependencies. Unlike static builds, it preserves all Kit features like SSR, API endpoints, server hooks, etc.
+- [svelte-adapter-banderole](https://github.com/zhom/banderole-integrations/tree/main/packages/sveltekit) - An adapter that makes one executable of your SvelteKit app for Linux, macOS or Windows, with Node.js and the installed packages in it, so native addons work without configuration.
 
 ### Lint
 
