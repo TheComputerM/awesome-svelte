@@ -167,6 +167,7 @@ _UI frameworks for mobile._
 - [svelte-audio-ui](https://svelte-audio-ui.vercel.app) - A set of accessible and composable Audio UI components. Built on top of shadcn-svelte, inspired by audio-ui, it's designed for you to copy, paste, and own.
 - [AgentsKit](https://github.com/AgentsKit-io/agentskit) - Headless chat and agent components plus a store for building AI apps in Svelte, with a framework-agnostic core supporting streaming, tools, memory and RAG.
 - [human-kit](https://ui.human-kit.com) - Headless, accessible UI primitives for Svelte 5 - ARIA semantics, keyboard interaction and focus management included, styling left entirely to you.
+- [SnowUI](https://github.com/SnowUI/SnowUI) - Native Svelte 5 UI component library built with pure semantic CSS tokens (no Tailwind required), built-in 60fps motion, light/dark + SnowUI/iOS themes, and 50 free core components ([Live Previews](https://snowui.dev)).
 
 ## UI Components
 
